@@ -9,5 +9,34 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-192729-30B0-CubeFreeIntervalTwoThirds",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every $\\varepsilon>0$, every sufficiently long initial interval $[1,N]$ has no projective three-cube-free subset larger than $(2/3+\\varepsilon)N$.",
+          "title": "Asymptotic density of projective cube-free sets in intervals",
+          "value": "This is the interval upper bound posed by Eberhard and Pohoata. The known cyclic bound uses modular sums and does not settle the interval claim."
+        },
+        "zh": {
+          "statement": "对任意 $\\varepsilon>0$，只要 $N$ 充分大，整数区间 $[1,N]$ 中不含三维射影立方体的任何子集的大小都不超过 $(2/3+\\varepsilon)N$。",
+          "title": "整数区间中射影立方体自由集合的渐近密度",
+          "value": "本题对应原文陈述《整数区间中射影立方体自由集合的渐近密度》，给出可独立核验的 Lean 命题。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Sean Eberhard",
+          "Cosmin Pohoata"
+        ],
+        "locator": "Section 1, page 2, Eberhard–Pohoata conjecture",
+        "path": "README.md",
+        "prior_credit": "Eberhard and Pohoata posed the interval conjecture. Yuchen Meng records it as Conjecture Three. Žarko Ranđelović restates it in the cited edition.",
+        "revision": "2868267a75061ee660b67a1fee78694bf8f08792",
+        "sha256": "bfb429df931b9d018430416d8a416cbfd20c026616707958939de8fa99b15e2c"
+      },
+      "state": "preparing",
+      "target_digest": "3833593c71efe1e7ca10ed13f5dcb4046c0ecae633f26409d93a3d906a655553"
+    }
+  }
 }

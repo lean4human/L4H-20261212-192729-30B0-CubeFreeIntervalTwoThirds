@@ -1,0 +1,76 @@
+{
+  "clauses": [
+    {
+      "excerpt": "at most $(2/3+o(1))N$",
+      "id": "source-claim",
+      "lean_fragment": "∀ ε : ℝ, 0 < ε → ∃ N₀ : ℕ, ∀ N : ℕ, N₀ ≤ N →\n    ∀ A : Finset ℕ, A ⊆ Finset.Icc 1 N → ProjectiveCubeFree A →\n      (A.card : ℝ) ≤ (2/3 + ε) * N",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-2868267a75061ee660b67a1fee78694bf8f08792",
+  "reading": {
+    "en": {
+      "contribution": "This is the interval upper bound posed by Eberhard and Pohoata. The known cyclic bound uses modular sums and does not settle the interval claim.",
+      "credit": "Žarko Ranđelović, Sets without projective cubes in cyclic groups, November 2026 arXiv edition, Section 1, page 2, Eberhard–Pohoata conjecture.",
+      "motivation": "This is the interval upper bound posed by Eberhard and Pohoata. The known cyclic bound uses modular sums and does not settle the interval claim.",
+      "statement": "For every $\\varepsilon>0$, every sufficiently long initial interval $[1,N]$ has no projective three-cube-free subset larger than $(2/3+\\varepsilon)N$.",
+      "title": "Asymptotic density of projective cube-free sets in intervals"
+    },
+    "zh": {
+      "contribution": "将该出处的完整命题写成闭合的 Lean 命题。",
+      "credit": "Žarko Ranđelović，《循环群中不含射影立方体的集合》，二零二六年十一月预印本第一版。Section 1, page 2, Eberhard–Pohoata conjecture。",
+      "motivation": "对《整数区间中射影立方体自由集合的渐近密度》作独立核验。",
+      "statement": "对任意 $\\varepsilon>0$，只要 $N$ 充分大，整数区间 $[1,N]$ 中不含三维射影立方体的任何子集的大小都不超过 $(2/3+\\varepsilon)N$。",
+      "title": "整数区间中射影立方体自由集合的渐近密度"
+    }
+  },
+  "repository": "lean4human/L4H-20261212-192729-30B0-CubeFreeIntervalTwoThirds",
+  "review_scope": {
+    "boundary_cases": "At small interval sizes the uniform asymptotic statement places no claim before its threshold. The empty set remains admissible.",
+    "correspondence": {
+      "conclusion": "The closed proposition states the full claimed bound or statement for all the source parameters.",
+      "correspondence": "The Lean domain is finite subsets of an ordinary initial interval of natural numbers. The threshold N₀ may depend on epsilon. Every triple is tested with ordinary addition.",
+      "definitions": "A projective cube consists of all nonempty sums of three generators. The generators may repeat.",
+      "hypotheses": "The quantified restrictions on the input agree with the arithmetic setting in the fixed edition.",
+      "reviewer": "site-review-lobA9BxgE9xaNXvxOPCaBcLnoHqFBfeuH_t9J3n88aQ",
+      "scope": "This is the interval upper bound posed by Eberhard and Pohoata. The known cyclic bound uses modular sums and does not settle the interval claim.",
+      "source_statement": "The point quotation is from Section 1, page 2, Eberhard–Pohoata conjecture of the cited edition."
+    },
+    "dependencies": "The frozen statement uses the finite set, number theoretic and ordered field definitions from Mathlib.",
+    "domains": "The Lean domain is finite subsets of an ordinary initial interval of natural numbers. The threshold N₀ may depend on epsilon. Every triple is tested with ordinary addition.",
+    "nonvacuity": "The empty set avoids all cubes. In a nontrivial group, a set with a single element of order at least four also avoids the full projective cube.",
+    "preparer": "site-publication-2868267a75061ee660b67a1fee78694bf8f08792",
+    "reviewer": "site-review-lobA9BxgE9xaNXvxOPCaBcLnoHqFBfeuH_t9J3n88aQ",
+    "source_sha256": "bfb429df931b9d018430416d8a416cbfd20c026616707958939de8fa99b15e2c",
+    "target_digest": "3833593c71efe1e7ca10ed13f5dcb4046c0ecae633f26409d93a3d906a655553"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Sean Eberhard",
+      "Cosmin Pohoata"
+    ],
+    "locator": "Section 1, page 2, Eberhard–Pohoata conjecture",
+    "path": "README.md",
+    "prior_credit": "Eberhard and Pohoata posed the interval conjecture. Yuchen Meng records it as Conjecture Three. Žarko Ranđelović restates it in the cited edition.",
+    "revision": "2868267a75061ee660b67a1fee78694bf8f08792",
+    "sha256": "bfb429df931b9d018430416d8a416cbfd20c026616707958939de8fa99b15e2c"
+  },
+  "source_digest": "bfb429df931b9d018430416d8a416cbfd20c026616707958939de8fa99b15e2c",
+  "sources": {
+    "README.md": {
+      "sha256": "bfb429df931b9d018430416d8a416cbfd20c026616707958939de8fa99b15e2c"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef ProjectiveCubeFree {G : Type} [AddCommMonoid G] (A : Finset G) : Prop :=\n  ¬ ∃ x y z : G, x ∈ A ∧ y ∈ A ∧ z ∈ A ∧ x + y ∈ A ∧ x + z ∈ A ∧\n    y + z ∈ A ∧ x + y + z ∈ A\n\ndef wishpool_target_prop : Prop :=\n  ∀ ε : ℝ, 0 < ε → ∃ N₀ : ℕ, ∀ N : ℕ, N₀ ≤ N →\n    ∀ A : Finset ℕ, A ⊆ Finset.Icc 1 N → ProjectiveCubeFree A →\n      (A.card : ℝ) ≤ (2/3 + ε) * N\n",
+    "state": "preparing",
+    "target_digest": "3833593c71efe1e7ca10ed13f5dcb4046c0ecae633f26409d93a3d906a655553"
+  },
+  "target_id": "proposition"
+}

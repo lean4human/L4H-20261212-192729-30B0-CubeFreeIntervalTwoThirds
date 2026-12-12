@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A threshold can be increased to at least one without changing the claim. A zero-length interval never obstructs the upper bound.",
+      "clause": "source-claim",
+      "conclusion": "The product of the interval length and two thirds plus the tolerance is the cardinality upper bound.",
+      "definitions": "The set is a subset of the first positive integers, with ordinary sums of all seven nonempty subsets of the three generator positions.",
+      "dependencies": "The formal model uses finite sets, natural-number addition and a real cardinality comparison from Mathlib.",
+      "hypotheses": "The interval inclusion and absence of the entire projective three-cube are separate hypotheses. Repeated generators are allowed in the source and the Lean file.",
+      "nonvacuity": "The nonzero residue classes modulo three give cube-free intervals whose cardinality ratio approaches two thirds.",
+      "quantifiers": "Each positive tolerance has its own eventual threshold before the quantifiers over integer interval sizes and finite subsets.",
+      "scope_and_credit": "Meng's Conjecture 3 attributes this bound to Eberhard and Pohoata. The cyclic theorem uses modular sums and leaves the interval claim open.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4f51c93df9893339245f2c94199a6c4a0d6789829213a3383a8a0d0136f7d263",
+  "repository": "lean4human/L4H-20261212-192729-30B0-CubeFreeIntervalTwoThirds",
+  "reviewer_operation": "site-review-lobA9BxgE9xaNXvxOPCaBcLnoHqFBfeuH_t9J3n88aQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Each positive tolerance has its own eventual threshold before the quantifiers over integer interval sizes and finite subsets. The set is a subset of the first positive integers, with ordinary sums of all seven nonempty subsets of the three generator positions. The interval inclusion and absence of the entire projective three-cube are separate hypotheses. Repeated generators are allowed in the source and the Lean file. The product of the interval length and two thirds plus the tolerance is the cardinality upper bound. A threshold can be increased to at least one without changing the claim. A zero-length interval never obstructs the upper bound. The nonzero residue classes modulo three give cube-free intervals whose cardinality ratio approaches two thirds. The formal model uses finite sets, natural-number addition and a real cardinality comparison from Mathlib. Meng's Conjecture 3 attributes this bound to Eberhard and Pohoata. The cyclic theorem uses modular sums and leaves the interval claim open.",
+  "source_digest": "bfb429df931b9d018430416d8a416cbfd20c026616707958939de8fa99b15e2c",
+  "target_id": "proposition"
+}

@@ -24,6 +24,30 @@
           "value": "本题对应原文陈述《整数区间中射影立方体自由集合的渐近密度》，给出可独立核验的 Lean 命题。"
         }
       },
+      "review": {
+        "boundary_cases": "At small interval sizes the uniform asymptotic statement places no claim before its threshold. The empty set remains admissible.",
+        "correspondence": {
+          "conclusion": "The closed proposition states the full claimed bound or statement for all the source parameters.",
+          "correspondence": "The Lean domain is finite subsets of an ordinary initial interval of natural numbers. The threshold N₀ may depend on epsilon. Every triple is tested with ordinary addition.",
+          "definitions": "A projective cube consists of all nonempty sums of three generators. The generators may repeat.",
+          "hypotheses": "The quantified restrictions on the input agree with the arithmetic setting in the fixed edition.",
+          "reviewer": "site-review-lobA9BxgE9xaNXvxOPCaBcLnoHqFBfeuH_t9J3n88aQ",
+          "scope": "This is the interval upper bound posed by Eberhard and Pohoata. The known cyclic bound uses modular sums and does not settle the interval claim.",
+          "source_statement": "The point quotation is from Section 1, page 2, Eberhard–Pohoata conjecture of the cited edition."
+        },
+        "dependencies": "The frozen statement uses the finite set, number theoretic and ordered field definitions from Mathlib.",
+        "domains": "The Lean domain is finite subsets of an ordinary initial interval of natural numbers. The threshold N₀ may depend on epsilon. Every triple is tested with ordinary addition.",
+        "evidence": {
+          "audit_sha256": "9050a873a2bf74e9b44ae2666173e88b31c359946df1b869c8c32bce761ae0a5",
+          "owner_pull_request": 1,
+          "proposal_sha256": "4f51c93df9893339245f2c94199a6c4a0d6789829213a3383a8a0d0136f7d263"
+        },
+        "nonvacuity": "The empty set avoids all cubes. In a nontrivial group, a set with a single element of order at least four also avoids the full projective cube.",
+        "preparer": "site-publication-2868267a75061ee660b67a1fee78694bf8f08792",
+        "reviewer": "site-review-lobA9BxgE9xaNXvxOPCaBcLnoHqFBfeuH_t9J3n88aQ",
+        "source_sha256": "bfb429df931b9d018430416d8a416cbfd20c026616707958939de8fa99b15e2c",
+        "target_digest": "3833593c71efe1e7ca10ed13f5dcb4046c0ecae633f26409d93a3d906a655553"
+      },
       "source": {
         "authors": [
           "Sean Eberhard",
@@ -35,7 +59,7 @@
         "revision": "2868267a75061ee660b67a1fee78694bf8f08792",
         "sha256": "bfb429df931b9d018430416d8a416cbfd20c026616707958939de8fa99b15e2c"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "3833593c71efe1e7ca10ed13f5dcb4046c0ecae633f26409d93a3d906a655553"
     }
   }
